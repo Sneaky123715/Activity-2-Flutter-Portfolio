@@ -85,7 +85,7 @@
                         <div class="col-md-4">
                             <div class="contact-item">
                                 <i class="fas fa-university fa-2x text-primary mb-3"></i>
-                                <h6>Institution</h6>
+                                <h6>College</h6>
                                 <p>Global Reciprocal Colleges<br>BSIT-204</p>
                             </div>
                         </div>
